@@ -3,7 +3,7 @@ title: "Understanding SIGMOD's Finances: Revenue, Spending, and Stability"
 authors: [manos-athanassoulis, rachel-pottinger]
 categories: [SIGMOD Community]
 excerpt: "As current and former Secretary/Treasurers of ACM SIGMOD, we want to share insights into SIGMOD's finances, how we use our resources, and why maintaining a healthy financial position matters to our community."
-image: /assets/posts/2026-12-15-understanding-sigmods-finances-revenue-spending-and-stability/figure1.png
+image: /assets/posts/2026-12-14-understanding-sigmods-finances-revenue-spending-and-stability/figure1.png
 ---
 
 As current and former Secretary/Treasurers of ACM SIGMOD, we want to share insights into SIGMOD's finances, how we use our resources, and why maintaining a healthy financial position matters to our community. The Secretary/Treasurer is an elected member of the SIGMOD Executive Committee, serving a four-year term and overseeing both financial and administrative matters.
@@ -49,7 +49,7 @@ Beyond organizing conferences, SIGMOD supports a range of activities that benefi
 ACM requires SIGs to maintain financial reserves to protect against unexpected financial difficulties. Specifically, these reserves must cover 50% of budgeted organizational expenses and 40% of budgeted conference expenses. Over the years, SIGMOD has built a substantial financial cushion, consistently maintaining a balance well above the required minimum. As the figure shows, SIGMOD's balance grew significantly over the past two decades, reaching a peak in FY2025, followed by a modest decline and subsequent stabilization.
 
 <figure>
-  <img src="{{ '/assets/posts/2026-12-15-understanding-sigmods-finances-revenue-spending-and-stability/figure1.png' | relative_url }}" alt="Line chart of SIGMOD's opening fund balance and the minimum reserves required by ACM, FY2008 to FY2027. The balance rises from about $0.4M in FY2008 to a peak of about $3.4M in FY2025, then levels off near $3.2M. The required minimum stays between about $0.2M and $0.7M.">
+  <img src="{{ '/assets/posts/2026-12-14-understanding-sigmods-finances-revenue-spending-and-stability/figure1.png' | relative_url }}" alt="Line chart of SIGMOD's opening fund balance and the minimum reserves required by ACM, FY2008 to FY2027. The balance rises from about $0.4M in FY2008 to a peak of about $3.4M in FY2025, then levels off near $3.2M. The required minimum stays between about $0.2M and $0.7M.">
   <figcaption><em>Note: Fiscal years do not align with conference years. A conference that takes place in the year YYYY impacts the finances of fiscal year YYYY+1.</em></figcaption>
 </figure>
 

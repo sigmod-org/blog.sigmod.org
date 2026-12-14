@@ -632,3 +632,11 @@
   name: "Xin Luna Dong"
   url: "http://lunadong.com"
   avatar: "/assets/authors/xin-luna-dong.jpg"
+"manos-athanassoulis":
+  name: "Manos Athanassoulis"
+  url: "https://cs-people.bu.edu/mathan/"
+  avatar: "/assets/authors/manos-athanassoulis.jpg"
+"rachel-pottinger":
+  name: "Rachel Pottinger"
+  url: "https://www.cs.ubc.ca/~rap/"
+  avatar: "/assets/authors/rachel-pottinger.jpg"

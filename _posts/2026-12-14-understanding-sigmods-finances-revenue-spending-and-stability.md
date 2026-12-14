@@ -19,7 +19,7 @@ SIGMOD's primary source of revenue (and expenditures) is its conference activity
 Beyond conference revenue, SIGMOD has several other income streams. In approximate annual terms, these include:
 
 - **Membership dues and subscriptions — approximately $20,000.** Revenue from members and subscriptions associated with SIGMOD.
-- **ACM Digital Library — approximately $100,000.** This revenue was higher before the transition to ACM Open and the broader move toward Open Access publishing. We are still assessing the long-term financial impact of this transition on SIGMOD.
+- **ACM Digital Library — has been approximately $100,000 (but the impact of ACM Open policy still unclear).** This revenue was higher before the transition to ACM Open and the broader move toward Open Access publishing. We are still assessing the long-term financial impact of this transition on SIGMOD.
 - **Interest income — variable.** SIGMOD earns interest on its financial reserves. This income depends on prevailing interest rates, and the relatively high rates of recent years have made it a more significant revenue source.
 
 These income streams, together with conference surpluses when they occur, help fund SIGMOD's broader activities and provide financial flexibility.
@@ -36,12 +36,12 @@ SIGMOD’s goal is to organize high-quality conferences while generating a reaso
 
 Beyond organizing conferences, SIGMOD supports a range of activities that benefit the broader data management community. The figures below represent approximate spending from SIGMOD's central budget, rather than individual conference budgets. Some amounts are annual, while others are per conference, and actual expenditures vary depending on the activities and projects supported.
 
-- **Student travel grants — in recent years up to $60,000 per conference.** These grants help students attend SIGMOD/PODS, particularly those with limited institutional funding. Beyond presenting their research, students can receive feedback, connect with other researchers, and join the community.
+- **Student travel grants — in recent years typically $20,000 or more per conference.** These grants help students attend SIGMOD/PODS, particularly those with limited institutional funding. Beyond presenting their research, students can receive feedback, connect with other researchers, and join the community.
 - **Awards and recognitions — approximately $25,000 annually.** SIGMOD supports an extensive awards program recognizing outstanding research, systems, service, mentorship, and contributions to the community. These include the Edgar F. Codd Innovations Award, the SIGMOD Contributions Award, the Systems Award, the Jim Gray Doctoral Dissertation Award, the Hector Garcia-Molina Distinguished Mentorship Award, and several paper, artifact, and service recognitions.
 - **Volunteers and community activities — between $20,000 and $40,000 per SIGMOD conference.** SIGMOD helps cover expenses associated with the volunteers who organize our conferences and support other community initiatives.
 - **Summer schools and educational activities — approximately $15,000 annually.** SIGMOD supports summer schools that provide specialized training and opportunities to interact with established researchers, particularly in developing research communities.
 - **Development of new software infrastructure — the last few years we have committed $25,000 annually.** SIGMOD supports the development of new software tools that improve conference governance and reduce the administrative burden on organizers. For example, SIGMOD has been funding the development of [Vidura](https://personal.ntu.edu.sg/assourav/research/VIDURA/index.html), a program committee formation tool developed by Sourav Bhowmick.
-- **Reviewing and publication governance — approximately $10,000 annually.** SIGMOD has been proactive in using tools to improve conference governance decision-making, such as [CLOSET](https://personal.ntu.edu.sg/assourav/research/DARE/closet.html), developed by Sourav Bhowmick, to identify potential conflicts of interest, as described in an earlier [SIGMOD blog post]({{ '/2021/05/24/the-end-of-manual-checking-era-its-time-for-automating-conflicts-of-interest-management-in-peer-reviewed-venues/' | relative_url }}).
+- **Reviewing and publication governance — approximately $10,000 annually.** SIGMOD has been proactive in using tools to improve conference governance decision-making, such as [CLOSET](https://personal.ntu.edu.sg/assourav/research/DARE/closet.html), to identify potential conflicts of interest, as described in an earlier [SIGMOD blog post]({{ '/2021/05/24/the-end-of-manual-checking-era-its-time-for-automating-conflicts-of-interest-management-in-peer-reviewed-venues/' | relative_url }}).
 - **Accessibility and inclusion — amounts vary.** SIGMOD supports initiatives that make participation in conferences and research publication more accessible. These include **free or subsidized childcare during SIGMOD/PODS**, helping researchers with young families attend, and **financial support for hardship waivers** for authors who cannot afford publication charges following ACM's transition to Open Access publishing.
 
 ## Financial stability and long-term planning
@@ -59,7 +59,7 @@ Previous SIGMOD Secretaries/Treasurers, Executive Committees, and General Chairs
 
 ## Looking ahead
 
-Looking ahead, we hope to continue strengthening SIGMOD's support for students, educational initiatives, conference accessibility, and community infrastructure. Maintaining sound finances will allow us to sustain these commitments while responding to new opportunities and evolving community needs.
+Looking ahead, we hope to continue strengthening SIGMOD's support for students, educational initiatives, conference accessibility, and community infrastructure. Doing so will require continued financial care: every new commitment must be weighed against its long-term cost and against the reserves SIGMOD needs to absorb unexpected conference losses. This is how we can keep our existing commitments while remaining ready for new opportunities and evolving community needs.
 
 We hope this overview helps clarify how SIGMOD manages its financial resources and supports our community. We welcome feedback and suggestions for future initiatives. Please feel free to reach out to the [SIGMOD officers](https://www.sigmod.org/about-sigmod/) with your thoughts.
 

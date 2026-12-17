@@ -39,6 +39,11 @@ A post names its author with `author: <key>`, or several with
 people (`author_keys`), makes the author pages that have no file in `author/`,
 and builds the list used by the Authors page and the sidebar.
 
+Every author of a post is also named in the Atom feed (`feed.xml`, which replaces
+jekyll-feed's built-in template to give one `<author>` per person) and in the page
+metadata (`_plugins/seo_authors.rb` makes jekyll-seo-tag's `<meta name="author">`
+and JSON-LD `author` list everyone, not only the first author).
+
 Posts imported from the old blog keep their old combined bylines (e.g.
 `author: azzaandpaolo`); that entry's `members` lists the people behind it, so the
 post is shown under each of them. The combined pages (`/author/azzaandpaolo/`)

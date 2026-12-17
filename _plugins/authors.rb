@@ -6,7 +6,8 @@
 #   author: azzaandpaolo            # combined byline imported from the old blog;
 #                                   # its _data/authors.yml entry lists `members`
 #
-# This plugin sets `author_keys` on every post (the people, in byline order),
+# This plugin sets `author_keys` on every post (the people, in byline order) and
+# `author_names` (their names as one string, as _includes/author-names.html writes it),
 # creates /author/<key>/ for every person who has no hand-made page in author/,
 # gives each author page its `author_posts`, and builds `site.data.author_index`
 # (one row per person, for the Authors page and the sidebar).
@@ -22,11 +23,23 @@ module SigmodAuthors
     members = (authors[key] || {})["members"]
     members && !members.empty? ? members.map(&:to_s) : [key]
   end
+
+  # "A", "A and B" or "A, B, and C", like _includes/author-names.html.
+  def self.names_for(keys, authors)
+    names = keys.map { |k| (authors[k] || {})["name"] || k }
+    return names.join(" and ") if names.size <= 2
+
+    "#{names[0..-2].join(", ")}, and #{names.last}"
+  end
 end
 
 Jekyll::Hooks.register :site, :post_read do |site|
   authors = site.data["authors"] || {}
-  site.posts.docs.each { |doc| doc.data["author_keys"] = SigmodAuthors.keys_for(doc, authors) }
+  site.posts.docs.each do |doc|
+    keys = SigmodAuthors.keys_for(doc, authors)
+    doc.data["author_keys"] = keys
+    doc.data["author_names"] = SigmodAuthors.names_for(keys, authors)
+  end
 end
 
 class SigmodAuthorPages < Jekyll::Generator
